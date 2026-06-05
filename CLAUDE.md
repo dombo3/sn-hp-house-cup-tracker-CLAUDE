@@ -100,7 +100,7 @@ Table, Business Rule, Script Include, UI Action, Client Script, Scheduled Job.
 
 > Update this section at the beginning/end of each work session!
 
-- [ ] Tables created
+- [x] Tables created (house, point_event) – `src/fluent/tables/`, build-verified
 - [ ] Seed data loaded
 - [ ] HouseCupUtils Script Include complete
 - [ ] Business Rule complete
