@@ -94,6 +94,18 @@ Table, Business Rule, Script Include, UI Action, Client Script, Scheduled Job.
 - For setting background color in a Client Script: `g_form.getElement('...').style.backgroundColor`
 - For UI Action dialogs, use ServiceNow `GlideDialogWindow` or `GlideModal`
 
+### REST 403 gotcha (seed data via Table API) — IMPORTANT
+
+Reading/writing a scoped custom table via the REST Table API returned **403 "Failed API level ACL Validation"** — even as admin, even with `ws_access=true`, `access=public`, and a grant-all `read` ACL. ACLs were a red herring.
+
+**Root cause:** the table's **dictionary (collection) record** was missing a dictionary **attribute**:
+`enforce_dot_walk_cross_scope_access=true`
+(Set it on the collection `sys_dictionary` record's *Attributes* field. A UI-created table in the same scope had it; the now-sdk-created table did not — hence one worked and the other 403'd.)
+
+**Fix in Fluent:** add it to the `Table()` definition's `attributes`, e.g.
+`attributes: { enforce_dot_walk_cross_scope_access: true }`,
+so a reinstall writes the attribute onto the collection dictionary record.
+
 ---
 
 ## Status
@@ -101,7 +113,7 @@ Table, Business Rule, Script Include, UI Action, Client Script, Scheduled Job.
 > Update this section at the beginning/end of each work session!
 
 - [x] Tables created (house, point_event) – `src/fluent/tables/`, build-verified
-- [ ] Seed data loaded
+- [x] Seed data loaded (4 houses, via MCP/HTTP) – see "REST 403 gotcha" below
 - [ ] HouseCupUtils Script Include complete
 - [ ] Business Rule complete
 - [ ] UI Action complete

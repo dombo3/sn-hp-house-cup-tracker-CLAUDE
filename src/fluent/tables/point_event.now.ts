@@ -18,7 +18,16 @@ export const x_1397649_hp_hou_1_point_event = Table({
         }),
 
         // Points awarded. Required. Negative values are allowed (deductions).
-        points: IntegerColumn({ label: 'Points', mandatory: true, hint: 'Can be negative (deductions allowed)' }),
+        points: IntegerColumn({
+            label: [
+                {
+                    hint: 'Can be negative (deductions allowed)',
+                    label: 'Points',
+                    plural: 'Points',
+                },
+            ],
+            mandatory: true,
+        }),
 
         // Why the points were awarded/deducted. Required.
         reason: StringColumn({ label: 'Reason', maxLength: 255, mandatory: true }),
@@ -28,5 +37,18 @@ export const x_1397649_hp_hou_1_point_event = Table({
 
         // Date of the event. Defaults to today via a dynamic default value script.
         event_date: DateColumn({ label: 'Event Date', default: 'javascript:gs.now()' }),
+    },
+    index: [
+        {
+            name: 'index',
+            unique: false,
+            element: 'house',
+        },
+    ],
+    actions: ['read', 'update', 'delete', 'create'],
+    allowWebServiceAccess: true,
+    attributes: {
+        // Required for cross-scope REST Table API access (avoids 403 "Failed API level ACL Validation").
+        enforce_dot_walk_cross_scope_access: true,
     },
 })

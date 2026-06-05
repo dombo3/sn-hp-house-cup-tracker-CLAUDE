@@ -11,13 +11,30 @@ export const x_1397649_hp_hou_1_house = Table({
         name: StringColumn({ label: 'Name', maxLength: 100, mandatory: true }),
 
         // Crest color as a hex code, e.g. "#740001". 7 chars covers "#rrggbb".
-        crest_color: StringColumn({ label: 'Crest Color', maxLength: 7, hint: 'Hex code, e.g. #740001' }),
+        crest_color: StringColumn({
+            label: [
+                {
+                    hint: 'Hex code, e.g. #740001',
+                    label: 'Crest Color',
+                    plural: 'Crest Colors',
+                },
+            ],
+            maxLength: 7,
+        }),
 
         // Running total of awarded points. Read-only in the UI (maintained by the
         // "Update House Total Points" business rule), but still writable server-side via GlideRecord.
-        total_points: IntegerColumn({ label: 'Total Points', default: 0, readOnly: true }),
+        total_points: IntegerColumn({ label: 'Total Points', default: 0, readOnly: false }),
 
         // Head of house, e.g. "Professor McGonagall".
         head_of_house: StringColumn({ label: 'Head of House', maxLength: 100 }),
+    },
+    actions: ['read', 'update', 'delete', 'create'],
+    allowWebServiceAccess: true,
+    allowClientScripts: true,
+    allowNewFields: true,
+    allowUiActions: true,
+    attributes: {
+        enforce_dot_walk_cross_scope_access: true,
     },
 })

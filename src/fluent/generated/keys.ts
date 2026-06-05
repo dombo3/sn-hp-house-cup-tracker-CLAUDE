@@ -25,11 +25,45 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_index'
+                        id: '1793336d2e2b4099b3e2865328fd47f4'
+                        key: {
+                            logical_table_name: 'x_1397649_hp_hou_1_point_event'
+                            col_name_string: 'house'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '189c9ee1c3954f1034d93d0ed40131bf'
+                        key: {
+                            sys_security_acl: 'dc9c9ee1c3954f1034d93d0ed40131b1'
+                            sys_user_role: {
+                                id: 'f78c1ee1c3954f1034d93d0ed4013133'
+                                key: {
+                                    name: 'x_1397649_hp_hou_1.test_table_user'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '1fb2da59f10c4e00b4bcac6285a177f9'
                         key: {
                             name: 'x_1397649_hp_hou_1_house'
                             element: 'total_points'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '209c9ee1c3954f1034d93d0ed40131ea'
+                        key: {
+                            sys_security_acl: 'e49c9ee1c3954f1034d93d0ed40131dc'
+                            sys_user_role: {
+                                id: 'f78c1ee1c3954f1034d93d0ed4013133'
+                                key: {
+                                    name: 'x_1397649_hp_hou_1.test_table_user'
+                                }
+                            }
                         }
                     },
                     {
@@ -42,11 +76,40 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: '389cdee1c3954f1034d93d0ed401314c'
+                        key: {
+                            name: 'x_1397649_hp_hou_1_test_table'
+                            element: 'NULL'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '44ed9ea5c3954f1034d93d0ed40131d4'
+                        key: {
+                            sys_security_acl: '0c0796a5c3554f1034d93d0ed4013185'
+                            sys_user_role: {
+                                id: '9c730169c3550f1034d93d0ed4013110'
+                                key: {
+                                    name: 'x_1397649_hp_hou_1.admin'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '45e3ec7e919e402dbe956b1cb0773b94'
                         key: {
                             name: 'x_1397649_hp_hou_1_house'
                             element: 'crest_color'
+                        }
+                    },
+                    {
+                        table: 'sys_db_object'
+                        id: '4a46fa3027a147ebba13577be09a9290'
+                        key: {
+                            name: 'x_1397649_hp_hou_1_test_table'
                         }
                     },
                     {
@@ -121,6 +184,26 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: '805e5ae5c3954f1034d93d0ed40131ea'
+                        key: {
+                            sys_security_acl: 'be4e9229c3954f1034d93d0ed40131a4'
+                            sys_user_role: {
+                                id: '9c730169c3550f1034d93d0ed4013110'
+                                key: {
+                                    name: 'x_1397649_hp_hou_1.admin'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'ua_table_licensing_config'
+                        id: '859cdee1c3954f1034d93d0ed40131c7'
+                        key: {
+                            name: 'x_1397649_hp_hou_1_test_table'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '8edde865caf34c1896182c4ff9c84312'
                         key: {
@@ -189,6 +272,19 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: 'b58e5e29c3954f1034d93d0ed40131c4'
+                        key: {
+                            sys_security_acl: 'dc8eda29c3954f1034d93d0ed40131d9'
+                            sys_user_role: {
+                                id: '9c730169c3550f1034d93d0ed4013110'
+                                key: {
+                                    name: 'x_1397649_hp_hou_1.admin'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: 'b66a5f7dca1648f0a60f75cb3e399b0c'
                         key: {
@@ -205,11 +301,52 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: 'c2cd9ea5c3954f1034d93d0ed40131b5'
+                        deleted: true
+                        key: {
+                            sys_security_acl: '0c0796a5c3554f1034d93d0ed4013185'
+                            sys_user_role: {
+                                id: 'f78c1ee1c3954f1034d93d0ed4013133'
+                                key: {
+                                    name: 'x_1397649_hp_hou_1.test_table_user'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'c4a4bc6166b04327ba4aaca83c6da1bb'
                         key: {
                             name: 'x_1397649_hp_hou_1_house'
                             element: 'name'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: 'c717daa5c3554f1034d93d0ed401318d'
+                        deleted: true
+                        key: {
+                            sys_security_acl: '0c0796a5c3554f1034d93d0ed4013185'
+                            sys_user_role: {
+                                id: '2831a114c611228501d4ea6c309d626d'
+                                key: {
+                                    name: 'admin'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: 'd09c9ee1c3954f1034d93d0ed4013193'
+                        key: {
+                            sys_security_acl: '409c9ee1c3954f1034d93d0ed4013179'
+                            sys_user_role: {
+                                id: 'f78c1ee1c3954f1034d93d0ed4013133'
+                                key: {
+                                    name: 'x_1397649_hp_hou_1.test_table_user'
+                                }
+                            }
                         }
                     },
                     {
@@ -234,6 +371,47 @@ declare global {
                             name: 'x_1397649_hp_hou_1_point_event'
                             element: 'reason'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: 'ec9cdee1c3954f1034d93d0ed4013120'
+                        key: {
+                            sys_security_acl: '289c9ee1c3954f1034d93d0ed40131fa'
+                            sys_user_role: {
+                                id: 'f78c1ee1c3954f1034d93d0ed4013133'
+                                key: {
+                                    name: 'x_1397649_hp_hou_1.test_table_user'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_user_role'
+                        id: 'f78c1ee1c3954f1034d93d0ed4013133'
+                        key: {
+                            name: 'x_1397649_hp_hou_1.test_table_user'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: 'f81e5ae5c3954f1034d93d0ed40131fa'
+                        key: {
+                            sys_security_acl: 'e30e5ea5c3954f1034d93d0ed4013169'
+                            sys_user_role: {
+                                id: '9c730169c3550f1034d93d0ed4013110'
+                                key: {
+                                    name: 'x_1397649_hp_hou_1.admin'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'fe9b8849f9874c0f8ed8db42db41d490'
+                        key: {
+                            name: 'x_1397649_hp_hou_1_test_table'
+                            element: 'NULL'
                         }
                     },
                     {
